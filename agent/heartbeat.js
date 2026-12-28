@@ -23,7 +23,7 @@ function writeAtomically(file, content) {
 /**
  * Write the current time to a file every interval while the Slack socket is connected.
  * @param {Object} options
- * @param {import('node:events').EventEmitter} options.socket - Emits "connected" and "disconnected".
+ * @param {{ on: (event: string, listener: () => void) => unknown, off: (event: string, listener: () => void) => unknown }} options.socket - Emits "connected" and "disconnected".
  * @param {string} options.file
  * @param {number} [options.intervalMs]
  * @param {() => number} [options.now]
