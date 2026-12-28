@@ -29,7 +29,7 @@ It ends with the steps left to do: create the Slack app, put the tokens in `.env
 - `npm run setup -- --dir ~/.config/my-other-bot` sets up a second bot.
 - `npm run setup -- --force` replaces an existing config and keeps a copy of the old files.
 
-To run it all the time, see [Deployment](./docs/deployment.md).
+To fit it to your own workflow, see [Customization](./docs/customization.md). To run it all the time, see [Deployment](./docs/deployment.md).
 
 ## App Overview
 
