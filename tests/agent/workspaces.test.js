@@ -41,7 +41,7 @@ describe('workspaces', () => {
     });
 
     it('lists local repos with their path next to cloned ones', () => {
-      assert.deepStrictEqual(listWorkspaces(root, { mine: outside }), ['mine (' + outside + ')', 'repo-a', 'repo-b']);
+      assert.deepStrictEqual(listWorkspaces(root, { mine: outside }), [`mine (${outside})`, 'repo-a', 'repo-b']);
     });
 
     it('marks read-only folders so the agent does not try to edit them', () => {

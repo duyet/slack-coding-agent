@@ -20,5 +20,8 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run check
+        if: ${{ !cancelled() }}
       - run: npm test
+        if: ${{ !cancelled() }}
       - run: docker build -f deploy/Dockerfile .
+        if: ${{ !cancelled() }}

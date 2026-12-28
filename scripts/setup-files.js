@@ -79,7 +79,8 @@ export function nameFolders(folders) {
   /** @type {Record<string, string>} */
   const named = {};
   for (const dir of folders) {
-    const base = path.basename(dir).replace(/[^A-Za-z0-9._-]+/g, '-').replace(/^[^A-Za-z0-9]+/, '') || 'repo';
+    const folderName = path.basename(dir).replace(/[^A-Za-z0-9._-]+/g, '-');
+    const base = folderName.replace(/^[^A-Za-z0-9]+/, '') || 'repo';
     let name = base;
     for (let i = 2; name in named; i++) name = `${base}-${i}`;
     named[name] = dir;
@@ -200,13 +201,13 @@ export function buildManifest(manifest, { name, description }) {
 /**
  * @param {string} template - Text with `{{NAME}}` placeholders.
  * @param {Record<string, string>} vars
- * @param {(value: string) => string} [escape]
+ * @param {(value: string) => string} [quote]
  * @returns {string}
  */
-export function fillTemplate(template, vars, escape = (value) => value) {
+export function fillTemplate(template, vars, quote = (value) => value) {
   return template.replace(/\{\{(\w+)\}\}/g, (_match, name) => {
     if (!(name in vars)) throw new Error(`Template needs ${name}`);
-    return escape(vars[name]);
+    return quote(vars[name]);
   });
 }
 

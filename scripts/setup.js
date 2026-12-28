@@ -148,7 +148,7 @@ async function main() {
     return;
   }
   if (existsSync(configFile) && !values.force) {
-    console.error(`${configFile} already exists. Use --dir for another bot, or --force to replace it (a copy is kept).`);
+    console.error(`${configFile} already exists. Use --dir for another bot, or --force to replace it and keep a copy.`);
     process.exitCode = 1;
     return;
   }
