@@ -1,0 +1,5 @@
+## ABOUT THE TEAM
+{{ABOUT}}
+
+## RULES
+{{RULES}}

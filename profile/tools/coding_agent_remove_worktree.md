@@ -1,0 +1,1 @@
+Remove a worktree you spawned with `coding_agent_spawn`, by its pane id. Refuses anything that is not a `bot-` agent in the {backend} worktrees folder. The git branch is kept, so a pushed or merge request branch is not lost.

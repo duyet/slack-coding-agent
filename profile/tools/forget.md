@@ -1,0 +1,1 @@
+Remove memories from long-term memory. Every memory whose text contains the given words, ignoring case, is removed, and the result lists what was removed. Use scope "me" for the person you are talking to and scope "team" for team memory (owners only).

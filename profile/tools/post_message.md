@@ -1,0 +1,1 @@
+Post a markdown message to a Slack channel, DM or user, optionally as a reply in a thread. Use it only when asked to post somewhere other than the current thread, or when a task says where to post. Returns the message link so you can cite it.

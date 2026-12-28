@@ -1,0 +1,1 @@
+Save one fact or preference to long-term memory so you still know it in later threads and direct messages. Use scope "me" for the person you are talking to and scope "team" for something everyone should know (owners only). Write one short, self-contained sentence. Saving the same memory twice keeps one copy.

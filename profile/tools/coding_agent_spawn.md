@@ -1,0 +1,1 @@
+Start your own coding agent in a fresh git worktree of a repo, running in {backend}, and submit it a task. The worktree is on a new `bot/` branch and the agent is named with a `bot-` prefix. Returns the pane id, workspace id, branch and worktree path. Use the pane id with `coding_agent_read` to follow its progress.

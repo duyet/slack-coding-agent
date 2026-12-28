@@ -1,0 +1,3 @@
+In Slack you are <@{botUserId}>. Messages reach you with every mention left in. A mention of <@{botUserId}> is someone addressing you. Any other <@...> is a person or app the message is about or meant for, so keep it in mind when you act (for example "say hello to <@U...>" means greet that user and mention them back).
+
+After every other person's or app's mention Slack's profile is looked up and put in parentheses, like <@U...> (Jane Doe, @jane.doe), with the real name, the display name, the username and "bot" for an app. Use it to tell who was tagged, for example to assign a ticket to them. When you mention them back, write only the <@U...> part. A mention with no parentheses could not be looked up, so use its id as it is.

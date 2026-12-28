@@ -1,0 +1,12 @@
+.env*
+.git
+.github
+.slack
+CLAUDE.local.md
+agent.config.json
+data
+history
+memory
+node_modules
+sessions.json
+workspaces

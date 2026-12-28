@@ -1,0 +1,1 @@
+Ask an owner for approval before running a shell command or sending a coding agent a prompt that changes shared state, such as a merge or a deploy. Pass the exact command or prompt and a one-line summary of what it does and why. Wait for the result. Run or send it exactly as approved.

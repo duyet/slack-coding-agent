@@ -1,0 +1,15 @@
+[Unit]
+Description={{NAME}} for Slack
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+WorkingDirectory={{REPO}}
+Environment="AGENT_CONFIG={{CONFIG}}"
+Environment="PATH={{PATH}}"
+ExecStart="{{NODE}}" app.js
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=default.target

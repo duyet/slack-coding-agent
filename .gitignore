@@ -1,0 +1,36 @@
+# Claude Code
+.claude/*.local.json
+
+# Environment
+.env*
+!.env.sample
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+
+# OAuth
+data/
+
+# Agent workspaces (cloned repos)
+workspaces/
+
+# Thread to session map
+sessions.json
+
+# Local agent config (repo paths, behavior)
+agent.config.json
+
+# Personal Claude Code instructions
+CLAUDE.local.md
+
+# Conversation history (one JSONL file per day)
+/history/
+
+# Long-term agent memory (team.md and users/*.md)
+/memory/

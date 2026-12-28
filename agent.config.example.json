@@ -1,0 +1,49 @@
+{
+  "workspacesDir": "workspaces",
+  "profileDir": "profile",
+  "owners": ["U0123456789"],
+  "repos": {
+    "my-app": "~/code/my-app"
+  },
+  "readOnly": {
+    "docs": "~/docs",
+    "shared": "~/code/shared"
+  },
+  "followSymlinks": false,
+  "plugins": ["~/plugins/team"],
+  "commands": {
+    "why": "team:why"
+  },
+  "codingAgents": {
+    "enabled": true,
+    "allowPrompt": true,
+    "backend": "rex",
+    "worktreesDir": "~/.rex/worktrees",
+    "spawn": { "kind": "claude", "args": [] }
+  },
+  "shell": {
+    "allow": ["cd *", "git *", "gh *", "jq *"],
+    "requireApproval": ["gh pr merge *", "*deploy*"],
+    "approvalTimeoutMinutes": 30
+  },
+  "provider": {
+    "type": "auto"
+  },
+  "behavior": {
+    "allowWrite": true
+  },
+  "history": {
+    "enabled": true,
+    "dir": "history"
+  },
+  "memory": {
+    "enabled": true,
+    "dir": "memory",
+    "maxBytes": 8000
+  },
+  "alerts": {
+    "bots": ["B0123456789"],
+    "channels": ["C0123456789"],
+    "ownerPowers": false
+  }
+}

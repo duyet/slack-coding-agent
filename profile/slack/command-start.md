@@ -1,0 +1,1 @@
+<@{user}> ran `/{command}` {text}

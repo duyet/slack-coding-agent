@@ -1,0 +1,4 @@
+{
+  "name": "slack-agent-profile",
+  "description": "Default prompts, skills and subagents for the Slack agent."
+}

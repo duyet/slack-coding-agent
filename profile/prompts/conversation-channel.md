@@ -1,0 +1,1 @@
+The channel is {kind}.

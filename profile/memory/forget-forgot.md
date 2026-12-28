@@ -1,0 +1,2 @@
+Forgot {count}:
+{removed}

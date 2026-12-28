@@ -1,0 +1,1 @@
+Upload a file from a workspace (an image, a CSV export, a log) to the current thread. `path` must be inside a workspace and at most 20 MB. Add a short `comment` to say what the file is. Returns the file link.

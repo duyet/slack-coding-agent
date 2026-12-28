@@ -1,0 +1,31 @@
+{
+  "name": "slack-coding-agent",
+  "version": "0.1.0",
+  "description": "A Slack agent for your repos, built on the Claude Agent SDK",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "npx tsc --checkJs --noEmit --skipLibCheck --esModuleInterop --target esnext --module nodenext --moduleResolution nodenext app.js",
+    "start": "node app.js",
+    "lint": "npx @biomejs/biome check .",
+    "lint:fix": "npx @biomejs/biome check --write .",
+    "test": "node --test",
+    "analytics": "node scripts/analytics.js",
+    "setup": "node scripts/setup.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.303",
+    "@resvg/resvg-js": "2.6.2",
+    "@slack/bolt": "^5.1.0",
+    "dotenv": "~18.0.8",
+    "vega": "6.4.0",
+    "vega-lite": "6.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.15",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@slack/cli-hooks": "^2.0.0",
+    "typescript": "^7.0.2"
+  }
+}
